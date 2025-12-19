@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-27T03:27:55 IST" name="Default suite" finished-at="2025-12-27T03:29:56 IST" duration-ms="120401">
+    <groups>
+    </groups>
+    <test started-at="2025-12-27T03:27:55 IST" name="Default test" finished-at="2025-12-27T03:29:56 IST" duration-ms="120401">
+      <class name="com.nagp.selenium.assignment.base.BaseTest">
+        <test-method is-config="true" signature="setUpSuite()[pri:0, instance:com.nagp.selenium.assignment.base.BaseTest@593e824f]" started-at="2025-12-27T03:27:55 IST" name="setUpSuite" finished-at="2025-12-27T03:27:55 IST" duration-ms="203" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpSuite -->
+        <test-method is-config="true" signature="tearDownSuite()[pri:0, instance:com.nagp.selenium.assignment.base.BaseTest@593e824f]" started-at="2025-12-27T03:29:56 IST" name="tearDownSuite" finished-at="2025-12-27T03:29:56 IST" duration-ms="366" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownSuite -->
+      </class> <!-- com.nagp.selenium.assignment.base.BaseTest -->
+      <class name="com.test.tests.ProductTest">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.reflect.Method)[pri:0, instance:com.test.tests.ProductTest@3a1d593e]" started-at="2025-12-27T03:27:56 IST" name="setUp" finished-at="2025-12-27T03:27:58 IST" duration-ms="2532" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[public void com.test.tests.ProductTest.testAddToCartFunctionality(java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testAddToCartFunctionality(java.lang.String)[pri:0, instance:com.test.tests.ProductTest@3a1d593e]" started-at="2025-12-27T03:27:58 IST" name="testAddToCartFunctionality" data-provider="productData" finished-at="2025-12-27T03:28:45 IST" duration-ms="46823" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[tv]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddToCartFunctionality -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.test.tests.ProductTest@3a1d593e]" started-at="2025-12-27T03:28:45 IST" name="tearDown" finished-at="2025-12-27T03:28:47 IST" duration-ms="1474" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testAddToCartFunctionality status=SUCCESS method=ProductTest.testAddToCartFunctionality(java.lang.String)[pri:0, instance:com.test.tests.ProductTest@3a1d593e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.reflect.Method)[pri:0, instance:com.test.tests.ProductTest@3a1d593e]" started-at="2025-12-27T03:28:47 IST" name="setUp" finished-at="2025-12-27T03:28:49 IST" duration-ms="2375" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[public void com.test.tests.ProductTest.testProductDetailsDisplay(java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testProductDetailsDisplay(java.lang.String)[pri:0, instance:com.test.tests.ProductTest@3a1d593e]" started-at="2025-12-27T03:28:49 IST" name="testProductDetailsDisplay" data-provider="productData" finished-at="2025-12-27T03:29:12 IST" duration-ms="23380" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[tv]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testProductDetailsDisplay -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.test.tests.ProductTest@3a1d593e]" started-at="2025-12-27T03:29:12 IST" name="tearDown" finished-at="2025-12-27T03:29:15 IST" duration-ms="2576" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testProductDetailsDisplay status=SUCCESS method=ProductTest.testProductDetailsDisplay(java.lang.String)[pri:0, instance:com.test.tests.ProductTest@3a1d593e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.test.tests.ProductTest -->
+      <class name="com.test.tests.SearchTest">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.reflect.Method)[pri:0, instance:com.test.tests.SearchTest@361c294e]" started-at="2025-12-27T03:29:15 IST" name="setUp" finished-at="2025-12-27T03:29:17 IST" duration-ms="2234" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[public void com.test.tests.SearchTest.testProductSearch(java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testProductSearch(java.lang.String)[pri:0, instance:com.test.tests.SearchTest@361c294e]" started-at="2025-12-27T03:29:17 IST" name="testProductSearch" data-provider="searchData" finished-at="2025-12-27T03:29:34 IST" duration-ms="16394" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[tv]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testProductSearch -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.test.tests.SearchTest@361c294e]" started-at="2025-12-27T03:29:34 IST" name="tearDown" finished-at="2025-12-27T03:29:35 IST" duration-ms="1583" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testProductSearch status=SUCCESS method=SearchTest.testProductSearch(java.lang.String)[pri:0, instance:com.test.tests.SearchTest@361c294e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.reflect.Method)[pri:0, instance:com.test.tests.SearchTest@361c294e]" started-at="2025-12-27T03:29:35 IST" name="setUp" finished-at="2025-12-27T03:29:38 IST" duration-ms="2409" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[public void com.test.tests.SearchTest.testRandomProductSearch(java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testRandomProductSearch(java.lang.String)[pri:0, instance:com.test.tests.SearchTest@361c294e]" started-at="2025-12-27T03:29:38 IST" name="testRandomProductSearch" data-provider="productData" finished-at="2025-12-27T03:29:54 IST" duration-ms="16271" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[tv]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRandomProductSearch -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.test.tests.SearchTest@361c294e]" started-at="2025-12-27T03:29:54 IST" name="tearDown" finished-at="2025-12-27T03:29:56 IST" duration-ms="1601" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testRandomProductSearch status=SUCCESS method=SearchTest.testRandomProductSearch(java.lang.String)[pri:0, instance:com.test.tests.SearchTest@361c294e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.test.tests.SearchTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

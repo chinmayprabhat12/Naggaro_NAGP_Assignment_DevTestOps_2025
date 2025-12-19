@@ -1,0 +1,443 @@
+2025-09-06 00:13:32.911 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Suite started: Selenium Test Suite - Parallel
+2025-09-06 00:13:33.216 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - ExtentReports initialized at: Current_Test_Results\ExtentReport.html
+2025-09-06 00:13:33.216 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Test suite setup completed
+2025-09-06 00:13:33.992 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testAddToCartFunctionality
+2025-09-06 00:13:38.393 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-09-06 00:14:06.414 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Screenshot captured: C:\Users\chinmayprabhat\Downloads\SeleniumAssignment\SeleniumAssignment\Current_Test_Results/screenshots\testAddToCartFunctionality_InvalidCase.png
+2025-09-06 00:14:08.201 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-09-06 00:14:08.330 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testProductDetailsDisplay
+2025-09-06 00:14:10.107 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-09-06 00:14:36.908 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Screenshot captured: C:\Users\chinmayprabhat\Downloads\SeleniumAssignment\SeleniumAssignment\Current_Test_Results/screenshots\testProductDetailsDisplay_InvalidCase.png
+2025-09-06 00:14:38.430 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-09-06 00:14:38.530 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testProductSearch
+2025-09-06 00:14:40.330 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-09-06 00:14:45.497 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-09-06 00:14:45.597 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testRandomProductSearch
+2025-09-06 00:14:47.345 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-09-06 00:14:53.946 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-09-06 00:14:53.946 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testEmptyEmailLogin
+2025-09-06 00:14:55.685 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-09-06 00:15:00.077 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Screenshot captured: C:\Users\chinmayprabhat\Downloads\SeleniumAssignment\SeleniumAssignment\Current_Test_Results/screenshots\testEmptyEmailLogin_InvalidCase.png
+2025-09-06 00:15:01.663 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-09-06 00:15:01.745 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testInvalidLogin
+2025-09-06 00:15:03.561 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-09-06 00:15:27.533 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Screenshot captured: C:\Users\chinmayprabhat\Downloads\SeleniumAssignment\SeleniumAssignment\Current_Test_Results/screenshots\testInvalidLogin_InvalidCase.png
+2025-09-06 00:15:28.905 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-09-06 00:15:29.045 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testAddToCartFunctionality
+2025-09-06 00:15:30.833 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-09-06 00:15:57.995 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Screenshot captured: C:\Users\chinmayprabhat\Downloads\SeleniumAssignment\SeleniumAssignment\Current_Test_Results/screenshots\testAddToCartFunctionality_InvalidCase.png
+2025-09-06 00:15:59.863 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-09-06 00:15:59.956 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testProductDetailsDisplay
+2025-09-06 00:16:01.762 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-09-06 00:16:24.273 [TestNG-tests-1] ERROR com.nagp.selenium.assignment.base.BaseTest - Failed to capture screenshot: Error communicating with the remote browser. It may have died.
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.28'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [e85a594b558cea0710124502ff311a0e, screenshot []]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.155, chrome: {chromedriverVersion: 139.0.7258.154 (9e0d6b2b47f..., userDataDir: C:\Users\CHINMA~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63914}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63914/devtoo..., se:cdpVersion: 139.0.7258.155, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e85a594b558cea0710124502ff311a0e
+2025-09-06 00:16:24.295 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-09-06 00:16:24.325 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testProductSearch
+2025-09-06 00:16:26.040 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-09-06 00:16:31.624 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-09-06 00:16:31.669 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testRandomProductSearch
+2025-09-06 00:16:33.399 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-09-06 00:16:48.744 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-09-06 00:16:48.748 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testEmptyEmailLogin
+2025-09-06 00:16:50.521 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-09-06 00:16:54.542 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Screenshot captured: C:\Users\chinmayprabhat\Downloads\SeleniumAssignment\SeleniumAssignment\Current_Test_Results/screenshots\testEmptyEmailLogin_InvalidCase.png
+2025-09-06 00:16:56.091 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-09-06 00:16:56.138 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testInvalidLogin
+2025-09-06 00:16:57.936 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-25 23:38:35.290 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Suite started: Default suite
+2025-12-25 23:38:35.746 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - ExtentReports initialized at: Current_Test_Results\ExtentReport.html
+2025-12-25 23:38:35.746 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Test suite setup completed
+2025-12-25 23:38:35.814 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testEmptyEmailLogin
+2025-12-25 23:38:41.874 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-25 23:38:49.654 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Screenshot captured: C:\Users\chinmayprabhat\Downloads\SeleniumAssignment\SeleniumAssignment\Current_Test_Results/screenshots\testEmptyEmailLogin_InvalidCase.png
+2025-12-25 23:38:51.054 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-25 23:38:52.310 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testInvalidLogin
+2025-12-25 23:38:54.468 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-25 23:39:19.168 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Screenshot captured: C:\Users\chinmayprabhat\Downloads\SeleniumAssignment\SeleniumAssignment\Current_Test_Results/screenshots\testInvalidLogin_InvalidCase.png
+2025-12-25 23:39:20.750 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-25 23:39:20.841 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testProductSearch
+2025-12-25 23:39:23.096 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-25 23:39:30.719 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-25 23:39:30.750 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testRandomProductSearch
+2025-12-25 23:39:32.957 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-25 23:39:39.096 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-25 23:39:39.173 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testAddToCartFunctionality
+2025-12-25 23:39:41.406 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-25 23:40:06.972 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Screenshot captured: C:\Users\chinmayprabhat\Downloads\SeleniumAssignment\SeleniumAssignment\Current_Test_Results/screenshots\testAddToCartFunctionality_InvalidCase.png
+2025-12-25 23:40:08.503 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-25 23:40:08.574 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testProductDetailsDisplay
+2025-12-25 23:40:10.832 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-25 23:40:39.223 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Screenshot captured: C:\Users\chinmayprabhat\Downloads\SeleniumAssignment\SeleniumAssignment\Current_Test_Results/screenshots\testProductDetailsDisplay_InvalidCase.png
+2025-12-25 23:40:40.807 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-25 23:40:41.735 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Extent report flushed successfully
+2025-12-25 23:40:41.736 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Test suite teardown completed
+2025-12-25 23:40:41.772 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Extent report flushed successfully
+2025-12-25 23:40:41.772 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Suite completed: Default suite
+2025-12-20 00:53:27.293 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Suite started: Default suite
+2025-12-20 00:53:27.556 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - ExtentReports initialized at: Current_Test_Results\ExtentReport.html
+2025-12-20 00:53:27.556 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Test suite setup completed
+2025-12-20 00:53:27.601 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testEmptyEmailLogin
+2025-12-20 00:53:29.910 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-20 00:53:35.763 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Screenshot captured: C:\Users\chinmayprabhat\Downloads\SeleniumAssignment\SeleniumAssignment\Current_Test_Results/screenshots\testEmptyEmailLogin_InvalidCase.png
+2025-12-20 00:53:37.069 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-20 00:53:37.520 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testInvalidLogin
+2025-12-20 00:53:39.263 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-20 00:54:02.734 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Screenshot captured: C:\Users\chinmayprabhat\Downloads\SeleniumAssignment\SeleniumAssignment\Current_Test_Results/screenshots\testInvalidLogin_InvalidCase.png
+2025-12-20 00:54:03.980 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-20 00:54:04.005 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testProductSearch
+2025-12-20 00:54:05.476 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-20 00:54:10.335 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-20 00:54:10.353 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testRandomProductSearch
+2025-12-20 00:54:11.802 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-20 00:54:16.466 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-20 00:54:16.500 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testAddToCartFunctionality
+2025-12-20 00:54:18.033 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-20 00:54:42.332 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Screenshot captured: C:\Users\chinmayprabhat\Downloads\SeleniumAssignment\SeleniumAssignment\Current_Test_Results/screenshots\testAddToCartFunctionality_InvalidCase.png
+2025-12-20 00:54:43.365 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-20 00:54:43.396 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testProductDetailsDisplay
+2025-12-20 00:54:44.911 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-20 00:55:10.369 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Screenshot captured: C:\Users\chinmayprabhat\Downloads\SeleniumAssignment\SeleniumAssignment\Current_Test_Results/screenshots\testProductDetailsDisplay_InvalidCase.png
+2025-12-20 00:55:11.612 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-20 00:55:11.933 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Extent report flushed successfully
+2025-12-20 00:55:11.933 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Test suite teardown completed
+2025-12-20 00:55:11.960 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Extent report flushed successfully
+2025-12-20 00:55:11.961 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Suite completed: Default suite
+2025-12-20 01:01:25.700 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Suite started: Default suite
+2025-12-20 01:01:25.933 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - ExtentReports initialized at: Current_Test_Results\ExtentReport.html
+2025-12-20 01:01:25.933 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Test suite setup completed
+2025-12-20 01:01:25.979 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testEmptyEmailLogin
+2025-12-20 01:01:27.890 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-20 01:01:31.863 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Screenshot captured: C:\Users\chinmayprabhat\Downloads\SeleniumAssignment\SeleniumAssignment\Current_Test_Results/screenshots\testEmptyEmailLogin_InvalidCase.png
+2025-12-20 01:01:32.945 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-20 01:01:33.352 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testInvalidLogin
+2025-12-20 01:01:34.829 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-20 01:01:58.119 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Screenshot captured: C:\Users\chinmayprabhat\Downloads\SeleniumAssignment\SeleniumAssignment\Current_Test_Results/screenshots\testInvalidLogin_InvalidCase.png
+2025-12-20 01:01:59.305 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-20 01:01:59.346 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testProductSearch
+2025-12-20 01:02:00.817 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-20 01:02:06.801 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-20 01:02:06.823 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testRandomProductSearch
+2025-12-20 01:02:08.457 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-20 01:02:14.826 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-20 01:02:14.855 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testAddToCartFunctionality
+2025-12-20 01:02:16.537 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-20 01:02:41.818 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Screenshot captured: C:\Users\chinmayprabhat\Downloads\SeleniumAssignment\SeleniumAssignment\Current_Test_Results/screenshots\testAddToCartFunctionality_InvalidCase.png
+2025-12-20 01:02:43.189 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-20 01:02:43.214 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testProductDetailsDisplay
+2025-12-20 01:02:44.980 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-20 01:03:10.494 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Screenshot captured: C:\Users\chinmayprabhat\Downloads\SeleniumAssignment\SeleniumAssignment\Current_Test_Results/screenshots\testProductDetailsDisplay_InvalidCase.png
+2025-12-20 01:03:11.946 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-20 01:03:12.336 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Extent report flushed successfully
+2025-12-20 01:03:12.336 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Test suite teardown completed
+2025-12-20 01:03:12.361 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Extent report flushed successfully
+2025-12-20 01:03:12.362 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Suite completed: Default suite
+2025-12-20 01:08:27.380 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Suite started: Default suite
+2025-12-20 01:08:27.598 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - ExtentReports initialized at: Current_Test_Results\ExtentReport.html
+2025-12-20 01:08:27.598 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Test suite setup completed
+2025-12-20 01:08:27.640 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testEmptyEmailLogin
+2025-12-20 01:08:29.891 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-20 01:08:33.444 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Screenshot captured: C:\Users\chinmayprabhat\Downloads\SeleniumAssignment\SeleniumAssignment\Current_Test_Results/screenshots\testEmptyEmailLogin_InvalidCase.png
+2025-12-20 01:08:34.800 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-20 01:08:35.254 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testInvalidLogin
+2025-12-20 01:08:36.902 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-20 01:08:40.208 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Screenshot captured: C:\Users\chinmayprabhat\Downloads\SeleniumAssignment\SeleniumAssignment\Current_Test_Results/screenshots\testInvalidLogin_InvalidCase.png
+2025-12-20 01:08:41.566 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-20 01:08:41.594 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testProductSearch
+2025-12-20 01:08:43.238 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-20 01:08:48.084 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-20 01:08:48.116 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testRandomProductSearch
+2025-12-20 01:08:49.751 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-20 01:08:54.375 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-20 01:08:54.406 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testAddToCartFunctionality
+2025-12-20 01:08:55.877 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-20 01:09:19.948 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Screenshot captured: C:\Users\chinmayprabhat\Downloads\SeleniumAssignment\SeleniumAssignment\Current_Test_Results/screenshots\testAddToCartFunctionality_InvalidCase.png
+2025-12-20 01:09:21.265 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-20 01:09:21.304 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testProductDetailsDisplay
+2025-12-20 01:09:22.846 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-20 01:09:48.072 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Screenshot captured: C:\Users\chinmayprabhat\Downloads\SeleniumAssignment\SeleniumAssignment\Current_Test_Results/screenshots\testProductDetailsDisplay_InvalidCase.png
+2025-12-20 01:09:49.320 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-20 01:09:49.630 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Extent report flushed successfully
+2025-12-20 01:09:49.630 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Test suite teardown completed
+2025-12-20 01:09:49.653 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Extent report flushed successfully
+2025-12-20 01:09:49.653 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Suite completed: Default suite
+2025-12-27 02:18:10.646 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Suite started: Selenium Test Suite - Parallel
+2025-12-27 02:18:10.927 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - ExtentReports initialized at: Current_Test_Results\ExtentReport.html
+2025-12-27 02:18:10.929 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Test suite setup completed
+2025-12-27 02:18:11.550 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testProductSearch
+2025-12-27 02:18:14.853 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 02:18:26.532 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 02:18:26.569 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testRandomProductSearch
+2025-12-27 02:18:28.559 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 02:18:33.465 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 02:18:33.467 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testEmptyEmailLogin
+2025-12-27 02:18:35.114 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 02:19:09.670 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Screenshot captured: C:\Users\chinmayprabhat\Downloads\SeleniumAssignment\SeleniumAssignment\Current_Test_Results/screenshots\testEmptyEmailLogin_InvalidCase.png
+2025-12-27 02:19:10.697 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 02:19:10.736 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testInvalidLogin
+2025-12-27 02:19:12.273 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 02:19:45.804 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Screenshot captured: C:\Users\chinmayprabhat\Downloads\SeleniumAssignment\SeleniumAssignment\Current_Test_Results/screenshots\testInvalidLogin_InvalidCase.png
+2025-12-27 02:19:46.874 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 02:19:46.935 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testAddToCartFunctionality
+2025-12-27 02:19:48.582 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 02:20:13.236 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Screenshot captured: C:\Users\chinmayprabhat\Downloads\SeleniumAssignment\SeleniumAssignment\Current_Test_Results/screenshots\testAddToCartFunctionality_InvalidCase.png
+2025-12-27 02:20:14.284 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 02:20:14.306 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testProductDetailsDisplay
+2025-12-27 02:20:15.803 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 02:20:41.941 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Screenshot captured: C:\Users\chinmayprabhat\Downloads\SeleniumAssignment\SeleniumAssignment\Current_Test_Results/screenshots\testProductDetailsDisplay_InvalidCase.png
+2025-12-27 02:20:42.955 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 02:20:42.984 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testProductSearch
+2025-12-27 02:20:44.554 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 02:20:49.040 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 02:20:49.056 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testRandomProductSearch
+2025-12-27 02:20:50.653 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 02:20:56.814 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 02:20:56.814 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testEmptyEmailLogin
+2025-12-27 02:20:58.439 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 02:21:33.393 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Screenshot captured: C:\Users\chinmayprabhat\Downloads\SeleniumAssignment\SeleniumAssignment\Current_Test_Results/screenshots\testEmptyEmailLogin_InvalidCase.png
+2025-12-27 02:21:34.784 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 02:21:34.803 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testInvalidLogin
+2025-12-27 02:21:36.635 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 02:22:10.850 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Screenshot captured: C:\Users\chinmayprabhat\Downloads\SeleniumAssignment\SeleniumAssignment\Current_Test_Results/screenshots\testInvalidLogin_InvalidCase.png
+2025-12-27 02:22:11.983 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 02:22:12.019 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testAddToCartFunctionality
+2025-12-27 02:22:13.553 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 02:22:37.849 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Screenshot captured: C:\Users\chinmayprabhat\Downloads\SeleniumAssignment\SeleniumAssignment\Current_Test_Results/screenshots\testAddToCartFunctionality_InvalidCase.png
+2025-12-27 02:22:38.955 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 02:22:38.979 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testProductDetailsDisplay
+2025-12-27 02:22:40.522 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 02:23:06.019 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Screenshot captured: C:\Users\chinmayprabhat\Downloads\SeleniumAssignment\SeleniumAssignment\Current_Test_Results/screenshots\testProductDetailsDisplay_InvalidCase.png
+2025-12-27 02:23:07.256 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 02:23:07.303 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testProductSearch
+2025-12-27 02:23:08.745 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 02:23:13.494 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 02:23:13.509 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testRandomProductSearch
+2025-12-27 02:23:15.067 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 02:23:21.111 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 02:23:21.112 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testEmptyEmailLogin
+2025-12-27 02:23:22.594 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 02:23:57.230 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Screenshot captured: C:\Users\chinmayprabhat\Downloads\SeleniumAssignment\SeleniumAssignment\Current_Test_Results/screenshots\testEmptyEmailLogin_InvalidCase.png
+2025-12-27 02:23:58.432 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 02:23:58.447 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testInvalidLogin
+2025-12-27 02:23:59.948 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 02:24:33.466 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Screenshot captured: C:\Users\chinmayprabhat\Downloads\SeleniumAssignment\SeleniumAssignment\Current_Test_Results/screenshots\testInvalidLogin_InvalidCase.png
+2025-12-27 02:24:34.814 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 02:24:35.203 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Extent report flushed successfully
+2025-12-27 02:24:35.203 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Test suite teardown completed
+2025-12-27 02:24:35.218 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Extent report flushed successfully
+2025-12-27 02:24:35.218 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Suite completed: Selenium Test Suite - Parallel
+2025-12-27 02:33:01.392 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Suite started: Selenium Test Suite - Parallel
+2025-12-27 02:33:01.688 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - ExtentReports initialized at: Current_Test_Results\ExtentReport.html
+2025-12-27 02:33:01.689 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Test suite setup completed
+2025-12-27 02:33:02.342 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testProductSearch
+2025-12-27 02:33:05.248 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 02:33:24.466 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 02:33:24.527 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testRandomProductSearch
+2025-12-27 02:33:26.922 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 02:33:44.797 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 02:33:44.802 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testEmptyEmailLogin
+2025-12-27 02:33:46.992 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 02:34:36.216 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Screenshot captured: C:\Users\chinmayprabhat\Downloads\SeleniumAssignment\SeleniumAssignment\Current_Test_Results/screenshots\testEmptyEmailLogin_InvalidCase.png
+2025-12-27 02:34:37.797 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 02:34:37.844 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testInvalidLogin
+2025-12-27 02:34:40.256 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 02:35:28.394 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Screenshot captured: C:\Users\chinmayprabhat\Downloads\SeleniumAssignment\SeleniumAssignment\Current_Test_Results/screenshots\testInvalidLogin_InvalidCase.png
+2025-12-27 02:35:30.065 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 02:35:30.216 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testAddToCartFunctionality
+2025-12-27 02:35:32.540 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 02:36:20.929 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 02:36:20.974 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testProductDetailsDisplay
+2025-12-27 02:36:23.508 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 02:36:49.560 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 02:36:49.610 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testProductSearch
+2025-12-27 02:36:51.830 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 02:37:11.495 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 02:37:11.541 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testRandomProductSearch
+2025-12-27 02:37:13.717 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 02:37:31.770 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 02:37:31.773 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testEmptyEmailLogin
+2025-12-27 02:37:33.926 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 02:38:22.275 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Screenshot captured: C:\Users\chinmayprabhat\Downloads\SeleniumAssignment\SeleniumAssignment\Current_Test_Results/screenshots\testEmptyEmailLogin_InvalidCase.png
+2025-12-27 02:38:28.463 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 02:38:28.499 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testInvalidLogin
+2025-12-27 02:38:30.777 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 02:39:19.244 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Screenshot captured: C:\Users\chinmayprabhat\Downloads\SeleniumAssignment\SeleniumAssignment\Current_Test_Results/screenshots\testInvalidLogin_InvalidCase.png
+2025-12-27 02:39:21.054 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 02:39:21.105 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testAddToCartFunctionality
+2025-12-27 02:39:23.444 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 02:40:14.749 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 02:40:14.795 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testProductDetailsDisplay
+2025-12-27 02:40:17.207 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 02:40:42.596 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 02:40:42.617 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testProductSearch
+2025-12-27 02:40:44.607 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 02:41:02.502 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 02:41:02.531 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testRandomProductSearch
+2025-12-27 02:41:04.714 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 02:41:22.604 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 02:41:22.606 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testEmptyEmailLogin
+2025-12-27 02:41:24.861 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 02:42:13.673 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Screenshot captured: C:\Users\chinmayprabhat\Downloads\SeleniumAssignment\SeleniumAssignment\Current_Test_Results/screenshots\testEmptyEmailLogin_InvalidCase.png
+2025-12-27 02:42:15.224 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 02:42:15.246 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testInvalidLogin
+2025-12-27 02:42:17.329 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 02:43:05.661 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Screenshot captured: C:\Users\chinmayprabhat\Downloads\SeleniumAssignment\SeleniumAssignment\Current_Test_Results/screenshots\testInvalidLogin_InvalidCase.png
+2025-12-27 02:43:07.512 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 02:43:08.115 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Extent report flushed successfully
+2025-12-27 02:43:08.115 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Test suite teardown completed
+2025-12-27 02:43:08.132 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Extent report flushed successfully
+2025-12-27 02:43:08.132 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Suite completed: Selenium Test Suite - Parallel
+2025-12-27 02:47:24.454 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Suite started: Default suite
+2025-12-27 02:47:24.727 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - ExtentReports initialized at: Current_Test_Results\ExtentReport.html
+2025-12-27 02:47:24.728 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Test suite setup completed
+2025-12-27 02:47:24.801 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testEmptyEmailLogin
+2025-12-27 02:47:27.974 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 02:48:16.868 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Screenshot captured: C:\Users\chinmayprabhat\Downloads\SeleniumAssignment\SeleniumAssignment\Current_Test_Results/screenshots\testEmptyEmailLogin_InvalidCase.png
+2025-12-27 02:48:18.720 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 02:48:19.506 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testInvalidLogin
+2025-12-27 02:48:21.469 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 02:49:31.794 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Suite started: Default suite
+2025-12-27 02:49:32.007 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - ExtentReports initialized at: Current_Test_Results\ExtentReport.html
+2025-12-27 02:49:32.007 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Test suite setup completed
+2025-12-27 02:49:32.600 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testProductSearch
+2025-12-27 02:49:35.365 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 02:49:53.318 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 02:49:53.394 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testRandomProductSearch
+2025-12-27 02:49:55.818 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 02:50:12.982 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 02:50:13.033 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testAddToCartFunctionality
+2025-12-27 02:50:15.529 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 02:51:09.664 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 02:51:09.729 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testProductDetailsDisplay
+2025-12-27 02:51:12.139 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 02:51:37.114 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 02:51:37.643 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Extent report flushed successfully
+2025-12-27 02:51:37.644 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Test suite teardown completed
+2025-12-27 02:51:37.686 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Extent report flushed successfully
+2025-12-27 02:51:37.686 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Suite completed: Default suite
+2025-12-27 02:58:01.054 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Suite started: Default suite
+2025-12-27 02:58:01.285 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - ExtentReports initialized at: Current_Test_Results\ExtentReport.html
+2025-12-27 02:58:01.287 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Test suite setup completed
+2025-12-27 02:58:01.648 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Extent report flushed successfully
+2025-12-27 02:58:01.648 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Suite completed: Default suite
+2025-12-27 02:59:30.609 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Suite started: Selenium Test Suite - Parallel
+2025-12-27 02:59:31.013 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - ExtentReports initialized at: Current_Test_Results\ExtentReport.html
+2025-12-27 02:59:31.014 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Test suite setup completed
+2025-12-27 02:59:31.468 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Extent report flushed successfully
+2025-12-27 02:59:31.468 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Test suite teardown completed
+2025-12-27 02:59:31.475 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Extent report flushed successfully
+2025-12-27 02:59:31.475 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Suite completed: Selenium Test Suite - Parallel
+2025-12-27 02:59:48.412 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Suite started: Default suite
+2025-12-27 02:59:48.664 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - ExtentReports initialized at: Current_Test_Results\ExtentReport.html
+2025-12-27 02:59:48.665 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Test suite setup completed
+2025-12-27 02:59:49.024 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Extent report flushed successfully
+2025-12-27 02:59:49.024 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Suite completed: Default suite
+2025-12-27 03:02:09.347 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Suite started: Selenium Test Suite - Parallel
+2025-12-27 03:02:09.599 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - ExtentReports initialized at: Current_Test_Results\ExtentReport.html
+2025-12-27 03:02:09.599 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Test suite setup completed
+2025-12-27 03:02:10.302 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testProductSearch
+2025-12-27 03:02:13.610 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 03:02:32.399 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 03:02:32.475 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testRandomProductSearch
+2025-12-27 03:02:35.093 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 03:02:52.781 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 03:02:52.807 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testAddToCartFunctionality
+2025-12-27 03:02:55.002 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 03:03:42.722 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 03:03:42.754 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testProductDetailsDisplay
+2025-12-27 03:03:45.057 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 03:04:10.322 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 03:04:10.427 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testProductSearch
+2025-12-27 03:04:12.742 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 03:04:30.594 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 03:04:30.631 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testRandomProductSearch
+2025-12-27 03:04:32.866 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 03:04:50.914 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 03:04:50.963 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testAddToCartFunctionality
+2025-12-27 03:04:53.291 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 03:05:41.242 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 03:05:41.267 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testProductDetailsDisplay
+2025-12-27 03:05:43.436 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 03:06:08.704 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 03:06:08.769 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testProductSearch
+2025-12-27 03:06:11.080 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 03:06:28.879 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 03:06:28.909 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testRandomProductSearch
+2025-12-27 03:06:31.687 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 03:06:49.832 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 03:06:49.863 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testAddToCartFunctionality
+2025-12-27 03:06:52.168 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 03:07:39.639 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 03:07:39.661 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testProductDetailsDisplay
+2025-12-27 03:07:41.857 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 03:08:06.321 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 03:08:06.799 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Extent report flushed successfully
+2025-12-27 03:08:06.800 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Test suite teardown completed
+2025-12-27 03:08:06.819 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Extent report flushed successfully
+2025-12-27 03:08:06.819 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Suite completed: Selenium Test Suite - Parallel
+2025-12-27 03:18:36.157 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Suite started: Selenium Test Suite - Parallel
+2025-12-27 03:18:36.483 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - ExtentReports initialized at: Current_Test_Results\ExtentReport.html
+2025-12-27 03:18:36.484 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Test suite setup completed
+2025-12-27 03:18:37.271 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testProductSearch
+2025-12-27 03:18:40.465 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 03:19:00.856 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 03:19:00.935 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testRandomProductSearch
+2025-12-27 03:19:03.447 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 03:19:21.379 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 03:19:21.437 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testAddToCartFunctionality
+2025-12-27 03:19:23.493 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 03:20:13.164 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 03:20:13.213 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testProductDetailsDisplay
+2025-12-27 03:20:15.461 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 03:20:43.743 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 03:20:43.809 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testProductSearch
+2025-12-27 03:20:45.842 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 03:21:03.717 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 03:21:03.754 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testRandomProductSearch
+2025-12-27 03:21:06.065 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 03:21:24.724 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 03:21:24.772 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testAddToCartFunctionality
+2025-12-27 03:21:27.005 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 03:22:19.508 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 03:22:19.529 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testProductDetailsDisplay
+2025-12-27 03:22:21.841 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 03:22:47.038 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 03:22:47.105 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testProductSearch
+2025-12-27 03:22:49.433 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 03:23:07.573 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 03:23:07.596 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testRandomProductSearch
+2025-12-27 03:23:09.913 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 03:23:28.445 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 03:23:28.492 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testAddToCartFunctionality
+2025-12-27 03:23:30.700 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 03:24:19.064 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 03:24:19.100 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testProductDetailsDisplay
+2025-12-27 03:24:21.848 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 03:24:50.929 [TestNG-tests-1] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 03:24:51.556 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Extent report flushed successfully
+2025-12-27 03:24:51.557 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Test suite teardown completed
+2025-12-27 03:24:51.583 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Extent report flushed successfully
+2025-12-27 03:24:51.583 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Suite completed: Selenium Test Suite - Parallel
+2025-12-27 03:27:55.531 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Suite started: Default suite
+2025-12-27 03:27:55.786 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - ExtentReports initialized at: Current_Test_Results\ExtentReport.html
+2025-12-27 03:27:55.787 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Test suite setup completed
+2025-12-27 03:27:56.324 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testAddToCartFunctionality
+2025-12-27 03:27:58.771 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 03:28:47.190 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 03:28:47.230 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testProductDetailsDisplay
+2025-12-27 03:28:49.533 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 03:29:15.569 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 03:29:15.610 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testProductSearch
+2025-12-27 03:29:17.746 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 03:29:35.823 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 03:29:35.896 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Starting test: testRandomProductSearch
+2025-12-27 03:29:38.241 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Initialized chrome driver
+2025-12-27 03:29:56.189 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - WebDriver closed
+2025-12-27 03:29:56.626 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Extent report flushed successfully
+2025-12-27 03:29:56.627 [main] INFO  com.nagp.selenium.assignment.base.BaseTest - Test suite teardown completed
+2025-12-27 03:29:56.657 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Extent report flushed successfully
+2025-12-27 03:29:56.658 [main] INFO  com.nagp.selenium.assignment.reporting.ExtentReportManager - Suite completed: Default suite
